@@ -1,0 +1,47 @@
+{
+    "model_type": "random_forest",
+    "random_state": 42,
+    "dataset_samples": 30,
+    "train_samples": 24,
+    "test_samples": 6,
+    "cv_f1_mean": 1.0,
+    "cv_f1_std": 0.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": {
+        "tn": 3,
+        "fp": 0,
+        "fn": 0,
+        "tp": 3
+    },
+    "classification_report": {
+        "Safe": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "Phishing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+        }
+    }
+}
